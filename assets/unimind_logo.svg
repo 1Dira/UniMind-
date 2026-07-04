@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">UniMind logo placeholder</title>
+  <desc id="desc">A dark blue UniMind monogram with connected learning nodes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="16" y1="12" x2="116" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1d4ed8"/>
+      <stop offset="0.52" stop-color="#0f2557"/>
+      <stop offset="1" stop-color="#07111f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="30" y1="34" x2="100" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#a7f3d0"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#bg)"/>
+  <path d="M27 81V44h12v36c0 10 6 16 16 16s16-6 16-16V44h12v37c0 17-11 27-28 27S27 98 27 81Z" fill="#f8fbff"/>
+  <path d="M79 96V44h11l15 22 15-22h11v52h-12V65l-11 16h-6L91 65v31H79Z" fill="#f8fbff" opacity=".92"/>
+  <path d="M26 30h76M37 30l21 20m44-20L82 51M58 50h24" fill="none" stroke="url(#accent)" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="26" cy="30" r="6" fill="#67e8f9"/>
+  <circle cx="58" cy="50" r="5" fill="#a7f3d0"/>
+  <circle cx="82" cy="51" r="5" fill="#67e8f9"/>
+  <circle cx="102" cy="30" r="6" fill="#a7f3d0"/>
+</svg>

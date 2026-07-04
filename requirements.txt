@@ -1,0 +1,13 @@
+streamlit
+langchain
+langchain-openai
+langchain-community
+langchain-chroma
+langchain-text-splitters
+langsmith
+chromadb
+youtube-transcript-api
+yt-dlp
+openai
+python-dotenv
+tiktoken
